@@ -1,0 +1,49 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #1f2937;
+  background: #f4f6f8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.page { min-height: 100vh; display: grid; justify-items: center; align-content: start; padding: 48px 24px; }
+
+.emi-card {
+  width: 100%;
+  max-width: 440px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+}
+.emi-card h1 { font-size: 1.25rem; margin: 0 0 20px; }
+
+.emi-form { display: grid; gap: 4px; }
+.emi-field { display: grid; gap: 6px; }
+.emi-field label { font-size: 0.875rem; font-weight: 600; }
+.emi-field input, .emi-field select {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  width: 100%;
+}
+.emi-field input:focus, .emi-field select:focus { outline: 2px solid #2563eb; outline-offset: 1px; }
+.emi-field.has-error input { border-color: #dc2626; }
+.emi-error { color: #dc2626; font-size: 0.8rem; min-height: 1.1em; margin: 0; }
+.tenure-row { display: grid; grid-template-columns: 1fr 120px; gap: 8px; }
+
+.emi-result { margin-top: 12px; border-top: 1px solid #e5e7eb; padding-top: 16px; }
+.emi-main { display: flex; justify-content: space-between; align-items: baseline; }
+.emi-main span { color: #4b5563; }
+.emi-main strong { font-size: 1.6rem; }
+.emi-breakdown { margin: 12px 0; display: grid; gap: 6px; }
+.emi-breakdown div { display: flex; justify-content: space-between; }
+.emi-breakdown dt { color: #4b5563; }
+.emi-breakdown dd { margin: 0; font-variant-numeric: tabular-nums; }
+.emi-bar { height: 10px; background: #2563eb; border-radius: 999px; overflow: hidden; display: flex; justify-content: flex-end; }
+.emi-bar-interest { background: #f59e0b; height: 100%; }
+.emi-bar-legend { font-size: 0.8rem; color: #4b5563; display: flex; align-items: center; gap: 6px; margin: 8px 0 0; }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.dot.principal { background: #2563eb; }
+.dot.interest { background: #f59e0b; margin-left: 10px; }
+.emi-empty { color: #4b5563; margin: 0; }
